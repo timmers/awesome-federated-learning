@@ -174,3 +174,6 @@ https://dvc.org/
 
 LEAF 
 https://leaf.cmu.edu/
+
+Cohortplane — self-hosted research infrastructure for distributed evaluation, bounded logistic-regression FedAvg, and node-local inference.
+https://github.com/lab-ambient/cohortplane
